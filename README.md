@@ -1,2 +1,19 @@
-# Turbo_Logic_
-A high-performance C++ project focused on fast problem solving, algorithms, and optimized logic building
+# TurboLogic 🚀
+
+TurboLogic is a high-performance C++ toolkit designed for fast coding,
+competitive programming, and efficient algorithm implementation.
+
+## 🔥 Features
+- Fast I/O setup
+- Utility functions (GCD, LCM, Power, Prime)
+- Custom data structures
+- Search algorithms
+- Clean and modular code
+
+## 🛠️ Tech Stack
+- C++
+
+## 🚀 Usage
+Compile and run:
+g++ main.cpp -o turbo
+./turbo
